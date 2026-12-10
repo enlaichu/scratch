@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Morse Trainer",
+    "slug": "morse-trainer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.morsetrainer"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1220",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.example.morsetrainer"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "react-native-audio-api",
+        {
+          "iosBackgroundMode": false,
+          "androidPermissions": [],
+          "androidForegroundService": false
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Morse Trainer uses the camera light to flash your Morse signal. It never takes photos or video.",
+          "recordAudioAndroid": false,
+          "barcodeScannerEnabled": false,
+          "microphonePermission": false
+        }
+      ],
+      "expo-status-bar"
+    ],
+    "backgroundColor": "#0B1220"
+  }
+}
